@@ -1,0 +1,1 @@
+@omicsnut, @jiywang3, the URL I showed for that fallback option was: https://www.ncbi.nlm.nih.gov/projects/sviewer/?id=NP_000032.1
